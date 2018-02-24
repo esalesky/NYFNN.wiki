@@ -1,0 +1,15 @@
+- [ ] init code rewrite (@liz)
+- [ ] related work write-up section (@liz, @andrew)
+- [ ] preprocessing: prepare actual IWSLT data (@liz)
+- [x] train in epochs like normal freaking people
+- [ ] generation
+  - [ ] dev/test sets
+  - [ ] evaluation: ppl, BLEU
+- [x] LSTMs (BiLSTMs)
+- [ ] checkpointing
+----------------------------
+would be nice for A1, but not necessary:
+- [ ] mini-batching (@coda)
+- [ ] attention
+- [ ] move all tuneable params to main.py or pass in a param file
+- [ ] logging
