@@ -1,0 +1,1 @@
+- why does it break if init_hidden is not assigned to None?
