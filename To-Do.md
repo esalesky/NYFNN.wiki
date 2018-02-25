@@ -1,12 +1,14 @@
 - [x] init code rewrite (@liz)
 - [ ] related work write-up section (@liz, @andrew)
-- [ ] preprocessing: prepare actual IWSLT data (@liz)
+- [ ] preprocessing: 
+  - [x] prepare actual IWSLT data (@liz)
+  - [ ] tokenization / bpe (@liz)
 - [x] train in epochs like normal freaking people
-- [ ] generation
-  - [ ] dev/test sets
-  - [ ] evaluation: ppl, BLEU
+- [x] generation
+  - [x] dev/test sets
+  - [x] evaluation: ppl, BLEU
 - [x] LSTMs (BiLSTMs)
-- [ ] checkpointing
+- [x] checkpointing
 ----------------------------
 would be nice for A1, but not necessary:
 - [ ] mini-batching (@coda)
