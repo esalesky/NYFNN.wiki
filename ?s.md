@@ -1,2 +1,3 @@
+- maxi-batches in pytorch: how to implement that?
 - why does it break if init_hidden is not assigned to None?
 - can decoder act on sequence for teacher forcing? (tried, appears not, why?)
