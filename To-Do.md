@@ -1,17 +1,4 @@
-- [x] init code rewrite (@liz)
-- [ ] related work write-up section (@liz, @andrew)
-- [ ] preprocessing: 
-  - [x] prepare actual IWSLT data (@liz)
-  - [ ] tokenization / bpe (@liz)
-- [x] train in epochs like normal freaking people
-- [x] generation
-  - [x] dev/test sets
-  - [x] evaluation: ppl, BLEU
-- [x] LSTMs (BiLSTMs)
-- [x] checkpointing
-----------------------------
-would be nice for A1, but not necessary:
-- [ ] mini-batching (@coda)
-- [ ] attention
-- [ ] move all tuneable params to main.py or pass in a param file
-- [ ] logging
+- [ ] prepare actual IWSLT data (bpe)
+- [ ] attn decoder: cuda capable + minibatching
+- [ ] decoder forward: set to teacher forcing
+- [ ] decoder forward: separate generate and forward (bc of teacher forcing)
