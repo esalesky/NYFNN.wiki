@@ -2,7 +2,7 @@ baseline:
 - [ ] attn decoder: cuda + minibatch capable
 - [ ] cross-entropy loss
 - [x] gradient clipping
-- [ ] learning rate decay by 0.5 after every 10 epochs + early stopping
+- [x] learning rate decay by 0.5 after every 10 epochs
 - [ ] beam search (beam size=5)
 
 not baseline:
@@ -13,3 +13,4 @@ maybe:
 - [ ] linear between embeds and hidden (personally I'd like to try this with and without to compare)
 - [ ] maxibatches
 - [ ] conditional gru for first decoder layer
+- [ ] early stopping? nematus default is just after 10. i think we're okay to not do this & just do 2 restarts
