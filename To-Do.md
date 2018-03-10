@@ -1,7 +1,7 @@
 baseline:
 - [ ] attn decoder: cuda + minibatch capable
 - [ ] cross-entropy loss
-- [ ] gradient clipping
+- [x] gradient clipping
 - [ ] learning rate decay by 0.5 after every 10 epochs + early stopping
 - [ ] beam search (beam size=5)
 
