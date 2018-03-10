@@ -1,4 +1,7 @@
-- [ ] prepare actual IWSLT data (bpe)
-- [ ] attn decoder: cuda capable + minibatching
-- [ ] decoder forward: set to teacher forcing
-- [ ] decoder forward: separate generate and forward (bc of teacher forcing)
+- [ ] attn decoder: cuda + minibatch capable
+- [ ] cross-entropy loss
+- [ ] maxibatches
+- [ ] beam search (beam size=5)
+
+not baseline:
+- [ ] morph-tag data, bpe it
