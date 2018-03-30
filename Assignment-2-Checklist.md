@@ -1,0 +1,12 @@
+- [ ] Morphgen evaluation with best model
+  - Random seed runs?
+- [ ] Morphgen w/o BPE
+- [ ] Analysis: Tokenization
+- [ ] Analysis: Systems
+- [ ] Methods: Beam Search
+- [ ] Analysis: Beam Search
+   - Requires Morphgen run
+- [ ] Graph: Dev BLEU by epochs
+- [ ] Graph: Test loss
+- [ ] Future Work
+- [ ] Conclusions
