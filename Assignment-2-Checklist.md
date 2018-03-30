@@ -4,6 +4,7 @@
 - [ ] Analysis: Tokenization - liz
 - [X] Analysis: Cond. GRU Decoders - Andrew
 - [ ] Analysis: Morphgen novel words counts - Andrew
+    - Requires best Morphgen run
 - [ ] Analysis: Final system results - All
 - [ ] Methods: Beam Search - Alex
 - [ ] Analysis: Beam Search - Alex/Andrew to provide beam search #'s
