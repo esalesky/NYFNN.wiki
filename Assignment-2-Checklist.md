@@ -2,7 +2,7 @@
   - Random seed runs? - Alex? if GPUs are free
 - [ ] Morphgen w/o BPE - Liz
 - [ ] Analysis: Tokenization - liz
-- [ ] Analysis: Cond. GRU Decoders - Andrew
+- [X] Analysis: Cond. GRU Decoders - Andrew
 - [ ] Analysis: Morphgen novel words counts - Andrew
 - [ ] Analysis: Final system results - All
 - [ ] Methods: Beam Search - Alex
