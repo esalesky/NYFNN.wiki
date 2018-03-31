@@ -9,7 +9,7 @@
 - [ ] Methods: Beam Search - Alex
 - [ ] Analysis: Beam Search - Alex/Andrew to provide beam search #'s
    - Requires best Morphgen run (Andrew)
-- [ ] Graph: Dev BLEU by epochs for baseline & morphgen - Andrew
+- [X] Graph: Dev BLEU by epochs for baseline & morphgen - Andrew
 - [X] Graph: gen output lengths - Liz
 - [X] Future Work - Liz
 - [ ] Conclusions - All
