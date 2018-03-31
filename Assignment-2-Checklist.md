@@ -1,6 +1,6 @@
 - [ ] Morphgen evaluation with best model - Andrew
   - Random seed runs? - Alex? if GPUs are free
-- [ ] Morphgen w/o BPE - Liz
+- [X] Morphgen w/o BPE - Liz
 - [X] Analysis: Tokenization - liz
 - [X] Analysis: Cond. GRU Decoders - Andrew
 - [ ] Analysis: Morphgen novel words counts - Andrew
