@@ -1,7 +1,7 @@
 - [ ] Morphgen evaluation with best model - Andrew
   - Random seed runs? - Alex? if GPUs are free
 - [ ] Morphgen w/o BPE - Liz
-- [-] Analysis: Tokenization - liz
+- [X] Analysis: Tokenization - liz
 - [X] Analysis: Cond. GRU Decoders - Andrew
 - [ ] Analysis: Morphgen novel words counts - Andrew
     - Requires best Morphgen run
@@ -12,6 +12,6 @@
 - [ ] Graph: Dev BLEU by epochs for baseline & morphgen - Andrew
 - [ ] Future Work - Liz
 - [ ] Conclusions - All
-- [ ] Re-organize it a bit tomorrow at meeting, All
+- [X] Re-organize implementation details, All
 
 All = Tomorrow @ 2 meeting
