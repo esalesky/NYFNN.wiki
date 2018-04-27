@@ -1,6 +1,6 @@
 # Thresholds
-[] 3 or 5 epoch burn-in
-[] Dev loss has either gone down less than some epsilon or has increased relative to last epoch
+[ ] 3 or 5 epoch burn-in
+[ ] Dev loss has either gone down less than some epsilon or has increased relative to last epoch
 # Experiments with Czech
 [] Average and Max embedding combinations
 [] Try different thresholds/burn-in combinations (to be listed later)
